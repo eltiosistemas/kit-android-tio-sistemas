@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vitrina</string>
+    <string name="canal">Servidores en marcha</string>
+    <string name="pedir">Pedir clave para entrar</string>
+    <string name="parar">Apagar todo</string>
+    <string name="uso">Sirve por la red local, por web y FTP, los archivos que el usuario elige; se apaga desde la app o la notificación</string>
+    <color name="icono_fondo">#0A1719</color>
+</resources>
