@@ -55,6 +55,17 @@ Lo borroso son datos personales tapados.
 dac8e3741f40c32aa2481d25a20f167f780fc12f5e1073507221566209d9c1ef
 ```
 
+### Si Play Protect te avisa
+
+Puede salir un aviso porque estas apps no están en Google Play y Google no conoce al desarrollador. Algunas, además, piden permisos delicados que necesitan para funcionar.
+
+1. Comprueba que descargaste el APK de este repositorio y que su huella coincide con la de [`apk/SHA256SUMS.txt`](apk/SHA256SUMS.txt).
+2. Si te ofrece **analizar la app**, acéptalo.
+3. Si todo coincide y confías en ella, abre **Más detalles** y elige **Instalar de todas formas**. Los nombres cambian según la versión de Android.
+4. Si dice que la app es **dañina** o la bloquea, no la instales y abre un Issue con una captura.
+
+**No desactives Play Protect.** No hace falta para instalar estas apps, y te protege de las demás.
+
 ## Compilar
 
 Necesitas **JDK 17** y el **SDK de Android** (plataforma 36; para Explorador, la 37.2). Indica dónde está el SDK con la variable `ANDROID_HOME`, o abre la carpeta de la app con Android Studio.
