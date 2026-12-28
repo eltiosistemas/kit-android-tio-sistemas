@@ -9,21 +9,24 @@
 
 ## Las apps
 
+## Las apps
+
 | App | Qué es | Versión | Descargar |
 |---|---|---|---|
-| [**CentroRed**](CentroRed/) | Centro de monitoreo y firewall | 1.2.1 | [APK](apk/CentroRed-v1.2.1.apk) |
-| [**DoctorWifi**](DoctorWifi/) | Encuentra dónde llega mejor tu wifi | 1.2 | [APK](apk/DoctorWifi-v1.2.apk) |
-| [**EscanearRed**](EscanearRed/) | Escáner de red tipo nmap | 1.0 | [APK](apk/EscanearRed-v1.0.apk) |
-| [**MonitorSistema**](MonitorSistema/) | El tablero de tu celular | 1.5.1 | [APK](apk/MonitorSistema-v1.5.1.apk) |
-| [**VerPermisos**](VerPermisos/) | Qué puede hacer cada app | 1.0 | [APK](apk/VerPermisos-v1.0.apk) |
-| [**RevisaAPK**](RevisaAPK/) | Revisa un APK antes de instalarlo | 1.0 | [APK](apk/RevisaAPK-v1.0.apk) |
-| [**Metadatos**](Metadatos/) | Lo que tus fotos cuentan de ti | 1.0 | [APK](apk/Metadatos-v1.0.apk) |
-| [**Buscador**](Buscador/) | Encuentra cualquier archivo | 1.0 | [APK](apk/Buscador-v1.0.apk) |
-| [**QueOcupa**](QueOcupa/) | En qué se va tu memoria | 1.0 | [APK](apk/QueOcupa-v1.0.apk) |
-| [**Compresor**](Compresor/) | Vídeos y fotos que pesan menos | 1.0 | [APK](apk/Compresor-v1.0.apk) |
-| [**Explorador**](Explorador/) | Archivos con pestañas | 2.0.1 | [APK](apk/Explorador-v2.0.1.apk) |
-| [**Vitrina**](Vitrina/) | Comparte archivos por wifi | 1.0.1 | [APK](apk/Vitrina-v1.0.1.apk) |
-| [**LauncherMatrix**](LauncherMatrix/) | Tu inicio, estilo Matrix | 1.1.3 | [APK](apk/LauncherMatrix-v1.1.3.apk) |
+| [**CentroRed**](CentroRed/) | Centro de monitoreo y firewall | 1.2.1 | [APK](https://github.com/eltiosistemas/kit-android-tio-sistemas/releases/download/APKs/CentroRed-v1.2.1.apk) |
+| [**DoctorWifi**](DoctorWifi/) | Encuentra dónde llega mejor tu wifi | 1.2 | [APK](https://github.com/eltiosistemas/kit-android-tio-sistemas/releases/download/APKs/DoctorWifi-v1.2.apk) |
+| [**EscanearRed**](EscanearRed/) | Escáner de red tipo nmap | 1.0 | [APK](https://github.com/eltiosistemas/kit-android-tio-sistemas/releases/download/APKs/EscanearRed-v1.0.apk) |
+| [**MonitorSistema**](MonitorSistema/) | El tablero de tu celular | 1.5.1 | [APK](https://github.com/eltiosistemas/kit-android-tio-sistemas/releases/download/APKs/MonitorSistema-v1.5.1.apk) |
+| [**VerPermisos**](VerPermisos/) | Qué puede hacer cada app | 1.0 | [APK](https://github.com/eltiosistemas/kit-android-tio-sistemas/releases/download/APKs/VerPermisos-v1.0.apk) |
+| [**RevisaAPK**](RevisaAPK/) | Revisa un APK antes de instalarlo | 1.0 | [APK](https://github.com/eltiosistemas/kit-android-tio-sistemas/releases/download/APKs/RevisaAPK-v1.0.apk) |
+| [**Metadatos**](Metadatos/) | Lo que tus fotos cuentan de ti | 1.0 | [APK](https://github.com/eltiosistemas/kit-android-tio-sistemas/releases/download/APKs/Metadatos-v1.0.apk) |
+| [**Buscador**](Buscador/) | Encuentra cualquier archivo | 1.0 | [APK](https://github.com/eltiosistemas/kit-android-tio-sistemas/releases/download/APKs/Buscador-v1.0.apk) |
+| [**QueOcupa**](QueOcupa/) | En qué se va tu memoria | 1.0 | [APK](https://github.com/eltiosistemas/kit-android-tio-sistemas/releases/download/APKs/QueOcupa-v1.0.apk) |
+| [**Compresor**](Compresor/) | Vídeos y fotos que pesan menos | 1.0 | [APK](https://github.com/eltiosistemas/kit-android-tio-sistemas/releases/download/APKs/Compresor-v1.0.apk) |
+| [**Explorador**](Explorador/) | Archivos con pestañas | 2.0.1 | [APK](https://github.com/eltiosistemas/kit-android-tio-sistemas/releases/download/APKs/Explorador-v2.0.1.apk) |
+| [**Vitrina**](Vitrina/) | Comparte archivos por wifi | 1.0.1 | [APK](https://github.com/eltiosistemas/kit-android-tio-sistemas/releases/download/APKs/Vitrina-v1.0.1.apk) |
+| [**LauncherMatrix**](LauncherMatrix/) | Tu inicio, estilo Matrix | 1.1.3 | [APK](https://github.com/eltiosistemas/kit-android-tio-sistemas/releases/download/APKs/LauncherMatrix-v1.1.3.apk) |
+
 
 ## Capturas
 
