@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Launcher Matrix</string>
+    <color name="negro">#000000</color>
+    <style name="Tema" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/negro</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+    <style name="Dialogo" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/dialogo</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:colorAccent">#00FF66</item>
+        <item name="android:textColorPrimary">#B8FFD0</item>
+        <item name="android:textColorAlertDialogListItem">#B8FFD0</item>
+    </style>
+</resources>
