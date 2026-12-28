@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MonitorSistema</string>
+    <string name="w_ram">RAM</string>
+    <string name="w_bateria">Batería</string>
+    <string name="w_espacio">Espacio</string>
+    <string name="w_actualizar">Actualizar el widget</string>
+    <string name="w_descripcion">RAM, batería, temperatura y espacio libre de un vistazo</string>
+    <string name="b_temp">Temp.</string>
+    <string name="b_libre">Libre</string>
+    <string name="b_canal">Barra de estado del sistema</string>
+    <string name="b_quitar">Quitar barra</string>
+    <string name="b_uso">Muestra de forma continua RAM, batería, temperatura, espacio y red en una notificación que el usuario puede quitar</string>
+    <color name="icono_fondo">#000000</color>
+</resources>
