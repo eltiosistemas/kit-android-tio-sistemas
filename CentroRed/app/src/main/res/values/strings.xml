@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CentroRed</string>
+    <string name="canal_barra">Vigilancia en marcha</string>
+    <string name="canal_alertas">Alertas</string>
+    <string name="canal_altas">Alertas graves</string>
+    <string name="detener">Dejar de vigilar</string>
+    <string name="panico">Pánico</string>
+    <string name="seguir">Volver a conectar</string>
+    <string name="uso">Vigila la red del usuario y avisa de equipos nuevos, puertos abiertos y conexiones sospechosas; se puede detener desde la notificación</string>
+    <color name="icono_fondo">#000000</color>
+</resources>
