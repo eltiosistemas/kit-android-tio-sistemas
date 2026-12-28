@@ -57,6 +57,8 @@ dac8e3741f40c32aa2481d25a20f167f780fc12f5e1073507221566209d9c1ef
 
 ### Si Play Protect te avisa
 
+Recomiendo Desactivarlo para instalar  porque jode mucho , y luego de instalar lo que quieras lo vuelves a activar 
+esa mierda es como un antivirus del android y toda apk fuera de la play store es maligna pero cosa que no es asi en este caso
 Puede salir un aviso porque estas apps no están en Google Play y Google no conoce al desarrollador. Algunas, además, piden permisos delicados que necesitan para funcionar.
 
 1. Comprueba que descargaste el APK de este repositorio y que su huella coincide con la de [`apk/SHA256SUMS.txt`](apk/SHA256SUMS.txt).
